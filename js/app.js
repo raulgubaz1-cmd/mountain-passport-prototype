@@ -301,7 +301,7 @@
         '<div class="fork" id="forkPhoto" role="button" tabindex="0" aria-label="Открыть фото развилки"><img src="assets/fork-anchkho.jpg" alt="Развилка дорог и троп у перевала Анчхо, справа старый грузовик, на склоне деревянная хижина" loading="lazy">' +
         '<span class="tag" style="left:5%;top:37%"><b>1</b>Хижина: ориентир</span><span class="tag" style="left:40%;top:27%"><b>2</b>Тропа вверх по склону</span><span class="tag" style="left:6%;top:80%"><b>3</b>Дорога вниз</span><span class="zoom">' + ic("zoom", 20) + '</span></div>' +
         '<div class="hintbox"><b>Подсказка команды</b>Не идите по дороге. Ориентир: хижина на склоне, тропа идет мимо нее вверх.</div>' +
-        '<p class="caption">' + ic("camera", 14) + '<span>Фото: mechanik, <a href="https://commons.wikimedia.org/wiki/File:Georgia,_Abkhasia,_Gudauta_-_%D0%9F%D0%B5%D1%80%D0%B5%D0%B2%D0%B0%D0%BB_%D0%90%D0%BD%D1%87%D1%85%D0%BE_(%D0%9F%D1%8B%D0%B2),_2030_%D0%BC_WMID9590642.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, CC BY-SA 3.0</span></p>';
+        '<p class="caption">' + ic("camera", 14) + '<span>Фото: mechanik, <a href="https://commons.wikimedia.org/?curid=203859137" target="_blank" rel="noopener">Wikimedia Commons</a>, CC BY-SA 3.0</span></p>';
     } else {
       h += '<div class="empty">' + ic("camera", 30) + '<p>' + esc(r.forkNote) + '</p></div>';
     }
@@ -347,7 +347,7 @@
   /* карта */
   function initMap(r) {
     if (!window.L || !$("#routeMap")) return;
-    var map = L.map("routeMap", { zoomControl: true, scrollWheelZoom: false, attributionControl: true, tap: false });
+    var map = L.map("routeMap", { zoomControl: true, scrollWheelZoom: false, attributionControl: true, tap: false, minZoom: 10 });
     ctx.map = map;
     var topoL = L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", { maxZoom: 17, subdomains: "abc", attribution: 'Данные: © <a href="https://www.openstreetmap.org/copyright">участники OpenStreetMap</a>, SRTM | Стиль: © <a href="https://opentopomap.org">OpenTopoMap</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC-BY-SA</a>)' });
     var osmL = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">участники OpenStreetMap</a>' });
@@ -466,7 +466,7 @@
     roadend: { img: "assets/walk/f-roadend.jpg", w: 1280, h: 853, haov: 72, by: "GvozdevN", lic: "CC BY-SA 4.0", src: cu("Ауадхара. Конец дороги.JPG") },
     ford: { img: "assets/walk/f-ford.jpg", w: 1280, h: 853, haov: 72, by: "GvozdevN", lic: "CC BY-SA 4.0", src: cu("Авадхара. Общий вид.JPG") },
     valley: { img: "assets/walk/f-valley.jpg", w: 1280, h: 731, haov: 82, by: "GvozdevN", lic: "CC BY-SA 4.0", src: cu("Авадхара. Вид на север.JPG") },
-    pass: { img: "assets/fork-anchkho.jpg", w: 1400, h: 1050, haov: 66, by: "mechanik", lic: "CC BY-SA 3.0", src: cu("Georgia, Abkhasia, Gudauta - Перевал Анчхо (Пыв), 2030 м WMID9590642.jpg") },
+    pass: { img: "assets/fork-anchkho.jpg", w: 1400, h: 1050, haov: 66, by: "mechanik", lic: "CC BY-SA 3.0", src: "https://commons.wikimedia.org/?curid=203859137" },
     lake: { img: "assets/walk/f-lake.jpg", w: 1280, h: 960, haov: 64, by: "Vitosha", lic: "CC BY-SA 2.5", src: cu("Mountain Lake (Abkhazia).jpg") },
     sphere: { img: "assets/pano-croce-4096.jpg", sphere: true, by: "Cmglee", lic: "CC BY-SA 4.0", src: cu("Cmglee Wikimania2016 Monte Croce photosphere.jpg") }
   };

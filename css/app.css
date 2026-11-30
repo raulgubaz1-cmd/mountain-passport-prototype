@@ -13,7 +13,7 @@
   --water:#256F86; --water-bg:#D3E7EC; --rust:#B24E27; --rust-d:#8A3718; --rust-bg:#F2D9CB;
   --ochre:#E8AE35; --ochre-bg:#F8E7B8; --ochre-d:#8A5F0B; --danger:#A12B1C; --line:#D5CAAE;
   --easy:#5E8A45; --mid:#C98A12; --hard:#B23A22;
-  --serif:"Alegreya",Georgia,"Times New Roman",serif;
+  --serif:"Alegreya","Times New Roman",serif;
   --sans:"Onest",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
   --r:16px; --shadow:0 1px 0 rgba(23,37,31,.06),0 6px 18px rgba(23,37,31,.10);
   --tabh:62px;
