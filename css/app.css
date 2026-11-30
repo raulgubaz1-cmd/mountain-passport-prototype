@@ -457,3 +457,11 @@ p{margin:0}
 .pnlm-title-box{font-size:15px!important;line-height:1.2;padding:5px 8px!important;border-radius:8px}
 .pnlm-author-box{font-size:12px!important;padding:3px 8px!important}
 .pnlm-panorama-info{max-width:62%;bottom:8px!important}
+
+/* цифры: ровные, без старого стиля */
+body{font-variant-numeric:lining-nums}
+.stat b{font-family:var(--sans);font-weight:800;font-size:25px;letter-spacing:-.02em;line-height:1.15}
+.stat b span{font-size:13px;font-weight:600}
+.rowb .v,.lvl .ring b{font-family:var(--sans);font-weight:800}
+.lvl .ring b{font-size:26px}
+.foot{padding:18px}

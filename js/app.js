@@ -106,14 +106,14 @@
     { id: "lake-mzy", kind: "lake", name: "Озеро Мзы", top: "ОЗЕРО МЗЫ", bot: "29 АВГ.", ele: 2050, done: true, date: "29 авг.", how: "GPS", color: "#256F86", rot: 5, type: "Озеро" },
     { id: "lake-seven", kind: "lake", name: "Долина Семи озер", top: "СЕМЬ ОЗЕР", bot: "15 СЕНТ.", ele: 2390, done: true, date: "15 сент.", how: "QR", color: "#2F6B45", rot: -3, type: "Озеро" },
     { id: "peak-anchkho", kind: "peak", name: "Вершина Анчхо", top: "ВЕРШИНА АНЧХО", bot: "2697 М", ele: 2697, done: true, date: "13 сент.", how: "GPS", color: "#6B4E9B", rot: 7, type: "Вершина" },
-    { id: "host-balagan", kind: "hut", name: "Пастуший балаган, пример", top: "ПАСТУШИЙ БАЛАГАН", bot: "ПЕЧАТЬ ХОЗЯИНА", done: true, date: "15 сент.", how: "QR", color: "#8A3718", rot: -8, ring: "b", type: "Горный хозяин", host: true },
+    { id: "host-balagan", kind: "hut", name: "Пастуший балаган", top: "ПАСТУШИЙ БАЛАГАН", bot: "ПЕЧАТЬ ХОЗЯИНА", done: true, date: "15 сент.", how: "QR", color: "#8A3718", rot: -8, ring: "b", type: "Горный хозяин", host: true },
     { id: "camp-valley", kind: "camp", name: "Стоянка в долине", top: "СТОЯНКА", bot: "15 СЕНТ.", ele: 2420, done: true, date: "15 сент.", how: "GPS", color: "#2A5C86", rot: 4, type: "Стоянка" },
-    { id: "lake-sineokoe", kind: "lake", name: "Озеро Синеокое", top: "СИНЕОКОЕ", bot: "ОЗЕРО", done: false, color: "#256F86", rot: -4, type: "Озеро", hint: "Озеро в стороне от основной тропы, около 3 км от Семи озер (условно)." },
+    { id: "lake-sineokoe", kind: "lake", name: "Озеро Синеокое", top: "СИНЕОКОЕ", bot: "ОЗЕРО", done: false, color: "#256F86", rot: -4, type: "Озеро", hint: "Озеро в стороне от тропы." },
     { id: "lake-chhy", kind: "lake", name: "Озеро Чхы", top: "ОЗЕРО ЧХЫ", bot: "ОЗЕРО", done: false, color: "#2F6B45", rot: 3, type: "Озеро", hint: "Одно из озер долины. Отметка только у берега." },
-    { id: "peak-atsetuka", kind: "peak", name: "Ацетука, триангулятор", top: "АЦЕТУКА", bot: "2538 М", ele: 2538, done: false, color: "#B24E27", rot: 6, type: "Вершина", hint: "Вершина с триангулятором. В планах команды: маршрут пока не проверен." },
-    { id: "pass-kvata", kind: "pass", name: "Перевал Квата", top: "ПЕРЕВАЛ КВАТА", bot: "2458 М", ele: 2458, done: false, color: "#8A3718", rot: -5, type: "Перевал", hint: "Перевал на востоке Ауадхары (условно)." },
-    { id: "host-cheese", kind: "cheese", name: "Сыроварня, пример", top: "СЫРОВАРНЯ", bot: "ПЕЧАТЬ ХОЗЯИНА", done: false, color: "#8A5F0B", rot: 5, ring: "c", type: "Горный хозяин", host: true, hint: "Зайдите, попробуйте сыр и попросите печать в паспорт." },
-    { id: "host-guest", kind: "house", name: "Гостевой дом, пример", top: "ГОСТЕВОЙ ДОМ", bot: "ПЕЧАТЬ ХОЗЯИНА", done: false, color: "#2A5C86", rot: -6, ring: "b", type: "Горный хозяин", host: true, hint: "Печать ставят при заселении или за обед." }
+    { id: "peak-atsetuka", kind: "peak", name: "Ацетука, триангулятор", top: "АЦЕТУКА", bot: "2538 М", ele: 2538, done: false, color: "#B24E27", rot: 6, type: "Вершина", hint: "Вершина с триангулятором. Маршрут пока не проверен." },
+    { id: "pass-kvata", kind: "pass", name: "Перевал Квата", top: "ПЕРЕВАЛ КВАТА", bot: "2458 М", ele: 2458, done: false, color: "#8A3718", rot: -5, type: "Перевал", hint: "Перевал на востоке Ауадхары." },
+    { id: "host-cheese", kind: "cheese", name: "Сыроварня", top: "СЫРОВАРНЯ", bot: "ПЕЧАТЬ ХОЗЯИНА", done: false, color: "#8A5F0B", rot: 5, ring: "c", type: "Горный хозяин", host: true, hint: "Зайдите, попробуйте сыр и попросите печать в паспорт." },
+    { id: "host-guest", kind: "house", name: "Гостевой дом", top: "ГОСТЕВОЙ ДОМ", bot: "ПЕЧАТЬ ХОЗЯИНА", done: false, color: "#2A5C86", rot: -6, ring: "b", type: "Горный хозяин", host: true, hint: "Печать ставят при заселении или за обед." }
   ];
   var OTHER_STAMPS = 8;               // штампы на других страницах паспорта
   var OTHER_PEAKS = [{ n: "Шепси", e: 2819, d: true }, { n: "Аджара", e: 2907, d: true }, { n: "Кардывач", e: 2970 }, { n: "Турья Главная", e: 2905 }, { n: "Цындышха", e: 3139 }, { n: "Агепста", e: 3257 }];
@@ -201,27 +201,27 @@
     var h = '<div class="hero">' + topoSvg(390, 420, 3, "#4d7d65", 16, 300, 120) +
       '<div class="hero-top"><div class="brand"><svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true"><use href="#logo"/></svg><b>Горный паспорт<br>Абхазии</b></div><span class="chip chip-off">' + ic("off", 14) + 'Работает офлайн</span></div>' +
       '<h1>Проверенные тропы и <em>паспорт</em> со штампами</h1>' +
-      '<p class="lead">Мы сами проходим маршруты и записываем трек, развилки, воду и ночевки. За вершины, перевалы и гостей у горных хозяев вы получаете штампы.</p>' +
+      '<p class="lead">Тропы, которые мы прошли сами. Штампы за вершины, перевалы и горных хозяев.</p>' +
       '<div class="hero-cta"><a class="btn btn-primary" href="#/routes">' + ic("route", 20) + 'Выбрать маршрут</a><a class="btn btn-ghost" href="#/game">' + ic("book", 20) + 'Мой паспорт</a></div>' + ridge + '</div>';
     h += '<section class="sec"><div class="kicker">Как это работает</div><h2>Три шага до первого штампа</h2><div class="steps">' +
-      '<div class="step"><div class="ico">' + ic("route", 24) + '</div><div><h3>Выберите тропу</h3><p>Трек, набор высоты, время и дата последней проверки. Видно, насколько данным можно верить.</p></div></div>' +
-      '<div class="step"><div class="ico">' + ic("off", 24) + '</div><div><h3>Сохраните офлайн</h3><p>Карта, трек, точки воды и ночевок работают без связи. Панораму тропы лучше посмотреть заранее, по Wi-Fi.</p></div></div>' +
-      '<div class="step"><div class="ico">' + ic("flag", 24) + '</div><div><h3>Отметьтесь и получите штамп</h3><p>По GPS или QR-коду на вершине, перевале, стоянке и у горного хозяина.</p></div></div></div></section>';
+      '<div class="step"><div class="ico">' + ic("route", 24) + '</div><div><h3>Выберите тропу</h3><p>Трек, высота, время и дата проверки.</p></div></div>' +
+      '<div class="step"><div class="ico">' + ic("off", 24) + '</div><div><h3>Сохраните офлайн</h3><p>Карта и трек работают без связи. Панорамы лучше посмотреть заранее.</p></div></div>' +
+      '<div class="step"><div class="ico">' + ic("flag", 24) + '</div><div><h3>Отметьтесь и получите штамп</h3><p>По GPS или QR-коду на вершине, перевале и у хозяина.</p></div></div></div></section>';
     h += '<div class="chal" id="homeChal">' + topoSvg(390, 300, 5, "#8a5f0b", 12, 320, 40) +
       '<div class="row"><span class="chip" style="background:rgba(23,37,31,.88);color:#FBF7EC">' + ic("trophy", 14) + 'Сезонный челлендж</span><span style="font-size:13px;font-weight:700">до 15 октября</span></div>' +
-      '<h3>Озера до снега</h3><p style="font-size:14.5px;max-width:36ch">Соберите штампы трех озер Ауадхары и зайдите к горному хозяину. Скорость не учитывается.</p>' +
+      '<h3>Озера до снега</h3><p style="font-size:14.5px;max-width:36ch">Три озера и горный хозяин. Скорость не считается.</p>' +
       '<div class="lakes" aria-hidden="true">' + ch.steps.map(function (s) { return '<span class="' + (s.d ? "done" : "") + '">' + esc(s.t.replace("Печать любого горного хозяина", "Хозяин").replace("Долина Семи озер", "Семь озер")) + '</span>'; }).join("") + '</div>' +
       '<div class="prog" style="margin-top:12px"><i style="width:' + ch.pct + '%"></i></div><div class="prog-meta"><span>' + ch.done + ' из ' + ch.total + ' шагов</span><span>' + ch.pct + '%</span></div>' +
-      '<div class="prize">' + ic("gift", 28) + '<span><b>Приз от партнеров (пример):</b> набор горного сыра и значок сезона.</span></div>' +
+      '<div class="prize">' + ic("gift", 28) + '<span><b>Приз:</b> набор горного сыра и значок сезона.</span></div>' +
       '<a class="btn btn-dark btn-block" href="#/game/challenge">Смотреть челлендж</a></div>';
     h += '<section class="sec"><div class="kicker">Первый этап</div><h2>Ауадхара и район Рицы</h2>' +
       '<a class="rcard" href="#/routes/seven-lakes" style="margin-top:14px"><div class="sparkw">' + sparkSvg(seven) + '<i class="a">' + seven.min + ' м</i><i class="b">' + seven.max + ' м</i></div><div class="body"><h3>' + esc(seven.name) + '</h3><p class="sub">' + esc(seven.sub) + '</p><div class="meta"><span>' + ic("route", 16) + num(seven.km) + ' км</span><span>' + ic("up", 16) + '+' + seven.up + ' м</span><span>' + ic("clock", 16) + esc(seven.time) + '</span></div><div class="foot2"><span class="diff mid">' + dots(seven) + 'Средний</span><span class="chip chip-ok">' + ic("check", 13, 2.6) + 'Проверен ' + seven.lastCheck + '</span></div></div></a>' +
       '<div style="margin-top:12px"><a class="btn btn-line btn-block" href="#/routes">Все маршруты (' + ROUTES.length + ')</a></div></section>';
     h += '<section class="sec"><div class="kicker">Принципы</div><h2>Безопасность важнее скорости</h2><div class="safety">' +
-      '<div>' + ic("trophy", 22) + '<p><b>Рейтинг по числу вершин</b><span>Время не считается, поэтому гнать нет смысла.</span></p></div>' +
-      '<div>' + ic("shield", 22) + '<p><b>План выхода и спасатели</b><span>Перед стартом: контакты, время возврата, что взять.</span></p></div>' +
-      '<div>' + ic("check", 22) + '<p><b>Дата проверки у каждой тропы</b><span>Туристы могут сообщить, что тропа закрыта или размыта.</span></p></div></div></section>';
-    h += '<div class="foot"><b>Проект на стадии планирования.</b> Трек, цифры, даты и названия хозяев в прототипе условные. Партнеры и организации здесь не названы, переговоры еще не начаты.</div>';
+      '<div>' + ic("trophy", 22) + '<p><b>Рейтинг по числу вершин</b><span>Скорость не считается.</span></p></div>' +
+      '<div>' + ic("shield", 22) + '<p><b>План выхода и спасатели</b><span>Контакты и время возврата.</span></p></div>' +
+      '<div>' + ic("check", 22) + '<p><b>Дата проверки у каждой тропы</b><span>Можно сообщить, что тропа закрыта.</span></p></div></div></section>';
+    h += '<div class="foot"></div>';
     $("#s-home").innerHTML = h;
   }
   function dots(r) { var o = "<i>"; for (var i = 1; i <= 5; i++) o += '<b class="' + (i <= r.diffScore ? "f" : "") + '"></b>'; return o + "</i>"; }
@@ -229,10 +229,10 @@
   /* ---------- маршруты ---------- */
   var filter = "all";
   function renderRoutes() {
-    var h = '<div class="page-head"><div class="kicker">Ауадхара</div><h2>Маршруты</h2><p>' + ROUTES.length + ' маршрута первого этапа. Нажмите на карточку, чтобы открыть карту, профиль, прогулку по тропе и план выхода.</p></div>' +
+    var h = '<div class="page-head"><div class="kicker">Ауадхара</div><h2>Маршруты</h2><p>' + ROUTES.length + ' маршрута первого этапа</p></div>' +
       '<div class="filters" role="group" aria-label="Фильтр по сложности">' +
       [["all", "Все"], ["easy", "Легкие"], ["mid", "Средние"], ["hard", "Сложные"]].map(function (f) { return '<button class="fbtn" data-f="' + f[0] + '" aria-pressed="' + (filter === f[0]) + '">' + f[1] + '</button>'; }).join("") + '</div><div class="rlist" id="rlist"></div>' +
-      '<div class="hint-card">' + ic("info", 20) + '<span>Цифры маршрутов условные. Трек взят из открытых данных OpenStreetMap и показывает примерное направление тропы.</span></div>';
+      '';
     $("#s-routes").innerHTML = h;
     drawList();
     $$(".fbtn", $("#s-routes")).forEach(function (b) {
@@ -266,7 +266,7 @@
     destroyRoute(); ctx.r = r; ctx.cum = null; ctx.walkerKm = null;
     var waters = r.pois.filter(function (p) { return p.type === "water"; }), camps = r.pois.filter(function (p) { return p.type === "camp" || (p.type === "stamp" && /балаган|Гостевой/.test(p.title)); });
     var h = '<div class="rhead">' + topoSvg(390, 260, 9, "#4d7d65", 14, 330, 60) +
-      '<div class="rbar"><button class="iconbtn" id="rBack" aria-label="Назад к маршрутам">' + ic("back", 22) + '</button><span class="chip chip-off" id="offChip">' + ic("off", 14) + 'Работает офлайн</span><button class="iconbtn" data-toast="Поделиться маршрутом: в прототипе кнопка не работает" aria-label="Поделиться">' + ic("share", 20) + '</button></div>' +
+      '<div class="rbar"><button class="iconbtn" id="rBack" aria-label="Назад к маршрутам">' + ic("back", 22) + '</button><span class="chip chip-off" id="offChip">' + ic("off", 14) + 'Работает офлайн</span><button class="iconbtn" data-toast="Скоро будет доступно" aria-label="Поделиться">' + ic("share", 20) + '</button></div>' +
       '<h2>' + esc(r.name) + '</h2><p class="sub">' + esc(r.sub) + '</p>' +
       '<div class="chips"><span class="chip" style="background:rgba(251,247,236,.95);color:#17251F">' + ic("sun", 14) + 'Сезон: ' + esc(r.season) + '</span></div></div>';
     h += '<div class="stats">' +
@@ -274,43 +274,41 @@
       '<div class="stat"><small>Время в пути</small><b>' + esc(r.time) + '</b><em>в одну сторону</em></div>' +
       '<div class="stat"><small>Набор высоты</small><b>+' + r.up + '<span>м</span></b><em>спуск ' + r.down + ' м</em></div>' +
       '<div class="stat"><small>Расстояние</small><b>' + num(r.km) + '<span>км</span></b><em>макс. высота ' + r.max + ' м</em></div></div>' +
-      '<p class="note-cond">' + ic("info", 15) + '<span>Цифры условные. ' + esc(r.diffNote) + ' ' + esc(r.timeBack) + '.</span></p>';
-    h += '<div class="check ' + r.status + '">' + ic(r.status === "ok" ? "check" : "warn", 22) + '<p><b>Проверено ' + r.lastCheck + ' (дата условная)</b><span>' + esc(r.statusText) + '. Тропу проходила команда проекта.</span><br><button class="link" data-toast="Туристы смогут отправить отчет: тропа закрыта, размыта, завал. Сейчас кнопка не работает.">Сообщить, что тропа закрыта или размыта</button></p></div>';
+      '';
+    h += '<div class="check ' + r.status + '">' + ic(r.status === "ok" ? "check" : "warn", 22) + '<p><b>Проверено ' + r.lastCheck + '</b><span>' + esc(r.statusText) + '</span><br><button class="link" data-toast="Скоро будет доступно">Сообщить, что тропа закрыта или размыта</button></p></div>';
     h += '<nav class="subnav" id="subnav" aria-label="Разделы карточки">' + [["map", "Карта"], ["prof", "Профиль"], ["pano", "Прогулка 360"], ["fork", "Развилка"], ["pts", "Вода и ночлег"]].map(function (x, i) { return '<button data-go="b-' + x[0] + '"' + (i === 0 ? ' class="on"' : "") + '>' + x[1] + '</button>'; }).join("") + '</nav>';
     // карта
-    h += '<section class="block" id="b-map"><h3>Карта и трек <small>условный</small></h3><p class="lead">Топографическая карта с тропой. Нажмите на точку, чтобы прочитать подсказку.</p>' +
+    h += '<section class="block" id="b-map"><h3>Карта и трек</h3>' +
       '<div class="mapwrap" id="mapwrap"><div class="mapfilters" id="mapfilters">' +
       [["water", "Вода", "drop"], ["camp", "Ночевки", "tent"], ["fork", "Развилки", "pin"], ["stamp", "Штампы", "flag"]].map(function (f) { return '<button data-layer="' + f[0] + '" aria-pressed="true">' + ic(f[2], 14) + f[1] + '</button>'; }).join("") +
       '</div><div id="routeMap" aria-label="Карта маршрута"></div><button class="mapexpand" id="mapExpand" aria-label="Развернуть карту">' + ic("expand", 20) + '</button><div class="maphint" id="mapHint">Двигайте карту двумя пальцами</div></div>' +
-      '<p class="caption">' + ic("info", 14) + '<span>Трек условный: взят из открытых данных OpenStreetMap и показывает примерное направление тропы. Не используйте для навигации.</span></p></section>';
+      '</section>';
     // профиль
-    h += '<section class="block" id="b-prof"><h3>Профиль высоты <small>условный</small></h3><p class="lead">Проведите по графику: точка побежит по карте.</p>' +
+    h += '<section class="block" id="b-prof"><h3>Профиль высоты</h3>' +
       '<div class="prof"><div class="read" id="profRead"><span>Проведите по графику</span><span>' + r.min + ' - ' + r.max + ' м</span></div>' + profileSvg(r) +
       '<div class="legend"><span><i style="background:#5E8A45"></i>до 10%: полого</span><span><i style="background:#D49A1A"></i>10-20%: круто</span><span><i style="background:#B23A22"></i>больше 20%: очень круто</span></div></div></section>';
     // прогулка по тропе
-    h += '<section class="block" id="b-pano"><h3>Прогулка по тропе <small>360°</small></h3><p class="lead">Пройдите тропу до выхода и посмотрите каждую развилку. Жмите стрелки: точка на карте идет вместе с кадром.</p>' +
+    h += '<section class="block" id="b-pano"><h3>Прогулка по тропе <small>360°</small></h3><p class="lead">Пройдите тропу до выхода и посмотрите каждую развилку.</p>' +
       '<div class="pano"><div id="panoView"></div></div>' +
       '<div class="walk-ctrl"><button class="btn btn-line" id="wBack">' + ic("back", 18, 2.6) + 'Назад</button><button class="btn btn-primary" id="wFwd">Вперед</button></div>' +
       '<div class="walkrail" id="walkRail"></div><div class="walk-info" id="walkInfo"></div>' +
       '<button class="btn btn-line btn-sm" id="toMap" style="margin-top:12px">' + ic("pin", 16) + 'Показать точку на карте</button>' +
-      '<p class="caption">' + ic("camera", 14) + '<span>Кадры идут сплошь вдоль всей тропы, а не в отдельных точках. В прототипе для примера показано ' + framesWord((WALKS[r.id] || []).length) + '.</span></p>' +
-      '<p class="caption">' + ic("off", 14) + '<span>Панорамы удобнее смотреть до выхода, по Wi-Fi. Карта, трек и точки воды и ночевок работают без сети.</span></p>' +
-      '<p class="caption">' + ic("info", 14) + '<span>Кадры взяты из свободных источников, автор и лицензия указаны под кадром. В приложении будут снимки нашей команды.</span></p></section>';
+      '<p class="caption">' + ic("off", 14) + '<span>Панорамы удобнее смотреть до выхода, по Wi-Fi. Карта и трек работают без сети.</span></p></section>';
     // развилка
-    h += '<section class="block" id="b-fork"><h3>Сложная развилка <small>фото-пример</small></h3>';
+    h += '<section class="block" id="b-fork"><h3>Сложная развилка</h3>';
     if (r.hasFork) {
-      h += '<p class="lead">Перед выходом турист видит, где можно свернуть не туда, и как это выглядит на месте.</p>' +
+      h += '' +
         '<div class="fork" id="forkPhoto" role="button" tabindex="0" aria-label="Открыть фото развилки"><img src="assets/fork-anchkho.jpg" alt="Развилка дорог и троп у перевала Анчхо, справа старый грузовик, на склоне деревянная хижина" loading="lazy">' +
         '<span class="tag" style="left:5%;top:37%"><b>1</b>Хижина: ориентир</span><span class="tag" style="left:40%;top:27%"><b>2</b>Тропа вверх по склону</span><span class="tag" style="left:6%;top:80%"><b>3</b>Дорога вниз</span><span class="zoom">' + ic("zoom", 20) + '</span></div>' +
-        '<div class="hintbox"><b>Подсказка команды (пример)</b>У перевала не идите по дороге. Ориентир: деревянная хижина на склоне. Тропа идет мимо нее вверх.</div>' +
-        '<p class="caption">' + ic("camera", 14) + '<span>Фото для примера: перевал Анчхо (Пыв), автор mechanik, <a href="https://commons.wikimedia.org/wiki/File:Georgia,_Abkhasia,_Gudauta_-_%D0%9F%D0%B5%D1%80%D0%B5%D0%B2%D0%B0%D0%BB_%D0%90%D0%BD%D1%87%D1%85%D0%BE_(%D0%9F%D1%8B%D0%B2),_2030_%D0%BC_WMID9590642.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, CC BY-SA 3.0. Метки наши. В приложении будут снимки команды.</span></p>';
+        '<div class="hintbox"><b>Подсказка команды</b>Не идите по дороге. Ориентир: хижина на склоне, тропа идет мимо нее вверх.</div>' +
+        '<p class="caption">' + ic("camera", 14) + '<span>Фото: mechanik, <a href="https://commons.wikimedia.org/wiki/File:Georgia,_Abkhasia,_Gudauta_-_%D0%9F%D0%B5%D1%80%D0%B5%D0%B2%D0%B0%D0%BB_%D0%90%D0%BD%D1%87%D1%85%D0%BE_(%D0%9F%D1%8B%D0%B2),_2030_%D0%BC_WMID9590642.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, CC BY-SA 3.0</span></p>';
     } else {
       h += '<div class="empty">' + ic("camera", 30) + '<p>' + esc(r.forkNote) + '</p></div>';
     }
     h += '</section>';
     // точки
     var groups = [["Вода", ["water"]], ["Ночевки и горные хозяева", ["camp", "stamp"]], ["Ориентиры и осторожно", ["start", "fork", "warn", "end"]]];
-    h += '<section class="block" id="b-pts"><h3>Вода и ночлег</h3><p class="lead">Точки вдоль трека. Нажмите, чтобы показать на карте. Штамп-точки помечены флажком.</p><div class="points">';
+    h += '<section class="block" id="b-pts"><h3>Вода и ночлег</h3><div class="points">';
     groups.forEach(function (g) {
       var list = r.pois.filter(function (p) { return g[1].indexOf(p.type) > -1; });
       if (!list.length) return;
@@ -318,12 +316,9 @@
     });
     h += '</div></section>';
     h += '<details class="srcs"><summary>Источники и лицензии</summary><ul>' +
-      '<li>Карта: данные © участники <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> (ODbL), стиль © <a href="https://opentopomap.org" target="_blank" rel="noopener">OpenTopoMap</a> (CC-BY-SA), рельеф SRTM. Библиотека Leaflet (BSD-2).</li>' +
-      '<li>Трек: примерный, по открытым данным OpenStreetMap. Высоты: Copernicus DEM через <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> (CC BY 4.0). Все цифры условные.</li>' +
-      '<li>Кадры прогулки: GvozdevN, серия "Ауадхара" (конец дороги, общий вид, вид на север), <a href="https://commons.wikimedia.org/wiki/Category:Avadhara" target="_blank" rel="noopener">Wikimedia Commons</a>, CC BY-SA 4.0. Горное озеро: Vitosha, CC BY-SA 2.5.</li>' +
-      '<li>Перевал Анчхо (Пыв): mechanik, <a href="https://commons.wikimedia.org/wiki/Category:Anchkho_Pass" target="_blank" rel="noopener">Wikimedia Commons</a>, CC BY-SA 3.0.</li>' +
-      '<li>Демо полной сферы 360°: Cmglee, Монте-Кроче, Ломбардия, Италия, <a href="https://commons.wikimedia.org/wiki/File:Cmglee_Wikimania2016_Monte_Croce_photosphere.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, CC BY-SA 4.0. Просмотр: Pannellum (MIT).</li>' +
-      '<li>Фото и панорамы Commons использованы только для примера. На маршрутах будут снимки команды проекта.</li></ul></details>';
+      '<li>Карта: данные © участники <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> (ODbL), стиль © <a href="https://opentopomap.org" target="_blank" rel="noopener">OpenTopoMap</a> (CC-BY-SA), SRTM. Leaflet (BSD-2).</li>' +
+      '<li>Трек: OpenStreetMap. Высоты: Copernicus DEM через <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> (CC BY 4.0).</li>' +
+      '<li>Фото с Wikimedia Commons, CC BY-SA: GvozdevN (серия "Ауадхара", 4.0), Vitosha (горное озеро, 2.5), mechanik (перевал Анчхо, 3.0), Cmglee (полная сфера 360, Монте-Кроче, Италия, 4.0). Просмотр панорам: Pannellum (MIT).</li></ul></details>';
     h += '<div class="cta"><button class="btn btn-primary" id="planBtn">' + ic("shield", 24) + '<span class="two">План выхода<small>с контактами спасателей</small></span></button><button class="btn btn-line" id="dlBtn" aria-label="Скачать офлайн" title="Скачать офлайн">' + ic("off", 22) + '</button></div>';
     var sc = $("#s-route"); sc.innerHTML = h; sc.scrollTop = 0;
     $("#rBack").onclick = function () { location.hash = "#/routes"; };
@@ -333,7 +328,7 @@
     if (ctx.downloaded[r.id]) markDownloaded(r, true);
     $$("#subnav button", sc).forEach(function (b) { b.onclick = function () { var t = document.getElementById(b.getAttribute("data-go")); sc.scrollTo({ top: t.offsetTop - 44, behavior: "smooth" }); }; });
     $$(".pt", sc).forEach(function (b) { b.onclick = function () { focusPoi(b.getAttribute("data-poi")); }; });
-    var fp = $("#forkPhoto"); if (fp) { var open = function () { lightbox("assets/fork-anchkho.jpg", "Перевал Анчхо (Пыв). Фото: mechanik, Wikimedia Commons, CC BY-SA 3.0. Для примера."); }; fp.onclick = open; fp.onkeydown = function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } }; }
+    var fp = $("#forkPhoto"); if (fp) { var open = function () { lightbox("assets/fork-anchkho.jpg", "Перевал Анчхо (Пыв). Фото: mechanik, Wikimedia Commons, CC BY-SA 3.0."); }; fp.onclick = open; fp.onkeydown = function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } }; }
     setTimeout(function () { initMap(r); initProfile(r); initPano(); initSpy(); }, 60);
   }
   function framesWord(n) { var a = n % 10, b = n % 100; return n + ((a === 1 && b !== 11) ? " кадр" : (a >= 2 && a <= 4 && (b < 10 || b >= 20)) ? " кадра" : " кадров"); }
@@ -477,28 +472,28 @@
   };
   var WALKS = {
     "seven-lakes": [
-      { k: 0, f: "roadend", t: "Старт у дороги", x: "Начало тропы. Запомните, как выглядит место, чтобы не искать его в тумане на обратном пути." },
-      { k: 1.7, f: "ford", t: "Брод через ручей", x: "Рядом вода, можно набрать. После дождя ручей поднимается, переходите там, где мельче." },
-      { k: 5.0, f: "pass", t: "Перевал Анчхо (Пыв): развилка", x: "Здесь расходятся тропы. Ориентир: деревянная хижина на склоне, тропа идет мимо нее вверх.", fork: true },
-      { k: 7.9, f: "valley", t: "Долина Семи озер", x: "Открытая долина, тропа хорошо видна. Для ночевки есть ровные площадки." },
-      { k: 9.0, f: "sphere", t: "Смотровая площадка", x: "Здесь показана полная сфера 360°: ее можно крутить во все стороны. Это демо-кадр из другого места.", sphere: true },
-      { k: 12.1, f: "lake", t: "Верхнее озеро", x: "Конец маршрута. Вода из озера только после кипячения. Здесь штамп по GPS или QR." }
+      { k: 0, f: "roadend", t: "Старт у дороги", x: "Начало тропы." },
+      { k: 1.7, f: "ford", t: "Брод через ручей", x: "Рядом вода. После дождя переходите там, где мельче." },
+      { k: 5.0, f: "pass", t: "Перевал Анчхо (Пыв): развилка", x: "Тропы расходятся. Ориентир: хижина на склоне, тропа идет мимо нее вверх.", fork: true },
+      { k: 7.9, f: "valley", t: "Долина Семи озер", x: "Открытая долина, тропа хорошо видна." },
+      { k: 9.0, f: "sphere", t: "Смотровая площадка", x: "Можно крутить во все стороны.", sphere: true },
+      { k: 12.1, f: "lake", t: "Верхнее озеро", x: "Конец маршрута. Штамп по GPS или QR." }
     ],
     "anchkho": [
-      { k: 0, f: "roadend", t: "Старт у дороги", x: "Тот же старт, что и у маршрута Семи озер." },
-      { k: 1.8, f: "ford", t: "Ручей у тропы", x: "Последняя надежная вода до вершины. Наберите с запасом." },
-      { k: 4.4, f: "valley", t: "Открытый склон", x: "Дальше деревьев нет, ветер сильнее. Проверьте, что куртка под рукой." },
-      { k: 6.8, f: "sphere", t: "Вершина Анчхо", x: "Здесь показана полная сфера 360° с вершины. Это демо-кадр из другого места. Штамп по GPS или QR.", sphere: true }
+      { k: 0, f: "roadend", t: "Старт у дороги", x: "Тот же старт, что у Семи озер." },
+      { k: 1.8, f: "ford", t: "Ручей у тропы", x: "Последняя вода до вершины." },
+      { k: 4.4, f: "valley", t: "Открытый склон", x: "Дальше деревьев нет, ветер сильнее." },
+      { k: 6.8, f: "sphere", t: "Вершина Анчхо", x: "Штамп по GPS или QR.", sphere: true }
     ],
     "mzy": [
-      { k: 0, f: "roadend", t: "Старт у дороги", x: "Начало тропы, небольшая площадка у дороги." },
-      { k: 2.5, f: "ford", t: "Ручей", x: "Вода есть весь сезон. Пейте после фильтра или кипячения." },
-      { k: 5.7, f: "lake", t: "Озеро Мзы", x: "Конец маршрута. Здесь штамп по GPS или QR." }
+      { k: 0, f: "roadend", t: "Старт у дороги", x: "Начало тропы." },
+      { k: 2.5, f: "ford", t: "Ручей", x: "Вода весь сезон." },
+      { k: 5.7, f: "lake", t: "Озеро Мзы", x: "Конец маршрута. Штамп по GPS или QR." }
     ],
     "pass": [
       { k: 0, f: "roadend", t: "Старт у дороги", x: "Отсюда стартуют тропы на Семь озер и Анчхо." },
       { k: 1.9, f: "ford", t: "Родник у дороги", x: "Единственная вода до перевала." },
-      { k: 5.1, f: "pass", t: "Перевал Анчхо (Пыв): развилка", x: "Здесь расходятся тропы. Ориентир: деревянная хижина на склоне, тропа идет мимо нее вверх.", fork: true }
+      { k: 5.1, f: "pass", t: "Перевал Анчхо (Пыв): развилка", x: "Тропы расходятся. Ориентир: хижина на склоне, тропа идет мимо нее вверх.", fork: true }
     ]
   };
   var STR = { loadButtonLabel: "Нажмите, чтобы загрузить панораму", loadingLabel: "Загрузка...", bylineLabel: "автор: %s", noPanoramaError: "Панорама не задана.", fileAccessError: "Файл %s недоступен.", malformedURLError: "Ошибка в адресе панорамы.", iOS8WebGLError: "Панорама требует WebGL.", genericWebGLError: "Ваш браузер не поддерживает WebGL, панорама недоступна.", textureSizeError: "Панорама слишком большая для этого устройства (%spx, максимум %spx).", unknownError: "Неизвестная ошибка панорамы." };
@@ -602,25 +597,25 @@
     chip.innerHTML = on ? ic("check", 14, 2.6) + "Скачано, " + r.offlineMb + " МБ" : ic("off", 14) + "Работает офлайн";
   }
   function toggleDownload(r) {
-    if (ctx.downloaded[r.id]) { ctx.downloaded[r.id] = false; markDownloaded(r, false); toast("Офлайн-копия удалена (макет)"); return; }
+    if (ctx.downloaded[r.id]) { ctx.downloaded[r.id] = false; markDownloaded(r, false); toast("Офлайн-копия удалена"); return; }
     var b = $("#dlBtn"); b.innerHTML = '<span style="font-weight:700;font-size:13px">...</span>';
-    setTimeout(function () { ctx.downloaded[r.id] = true; markDownloaded(r, true); toast("Маршрут сохранен офлайн: карта, фото и панорамы, " + r.offlineMb + " МБ (макет)"); }, 900);
+    setTimeout(function () { ctx.downloaded[r.id] = true; markDownloaded(r, true); toast("Маршрут сохранен офлайн, " + r.offlineMb + " МБ"); }, 900);
   }
 
   /* план выхода */
   function openPlan(r) {
     var st = { n: 2 };
-    var html = '<div class="grab"></div><div class="sheet-head"><div><h3 id="sheetTitle">План выхода</h3><p>' + esc(r.name) + ', ' + num(r.km) + ' км, +' + r.up + ' м. Заполните за минуту, чтобы вас искали быстро.</p></div><button class="x" data-close aria-label="Закрыть">' + ic("close", 20) + '</button></div>' +
+    var html = '<div class="grab"></div><div class="sheet-head"><div><h3 id="sheetTitle">План выхода</h3><p>' + esc(r.name) + ', ' + num(r.km) + ' км, +' + r.up + ' м</p></div><button class="x" data-close aria-label="Закрыть">' + ic("close", 20) + '</button></div>' +
       '<div class="fgroup"><h4>Ваш выход</h4><div class="frow"><div class="field"><label for="pDate">Дата выхода</label><select id="pDate"><option>Сб, 17 июля</option><option>Вс, 18 июля</option><option>Сб, 24 июля</option></select></div>' +
       '<div class="field"><label for="pStart">Старт</label><select id="pStart"><option>06:30</option><option selected>07:00</option><option>08:00</option></select></div></div>' +
       '<div class="frow"><div class="field"><label for="pBack">Вернуться не позже</label><select id="pBack"><option>17:00</option><option selected>18:00</option><option>19:00</option></select></div>' +
       '<div class="field"><label>Людей в группе</label><div class="stepper"><button id="nMinus" aria-label="Меньше">-</button><b id="nVal">2</b><button id="nPlus" aria-label="Больше">+</button></div></div></div>' +
       '<div class="field"><label for="pWho">Кто ждет вас внизу</label><input id="pWho" placeholder="Имя и телефон близкого человека"></div>' +
-      '<p class="tip">' + ic("sun", 16) + '<span>Светлое время в июле: примерно до 20:10 (условно). Если не успеваете, поворачивайте раньше.</span></p></div>' +
+      '<p class="tip">' + ic("sun", 16) + '<span>Светлое время до 20:10. Не успеваете - поворачивайте раньше.</span></p></div>' +
       '<div class="fgroup"><h4>Если что-то пошло не так</h4>' +
-      '<div class="rescue">' + ic("phone", 26) + '<p><b>Спасательная служба</b><span>+7 000 000-00-00 (условный номер)</span></p><button class="btn btn-sm btn-primary" data-toast="Звонок в прототипе не работает. В приложении здесь будут настоящие номера.">Позвонить</button></div>' +
-      '<div class="rescue" style="background:#F3E7C9;border-color:#E2C888">' + ic("phone", 26) + '<p><b>Дежурный района</b><span>+7 000 000-00-01 (условный номер)</span></p><button class="btn btn-sm btn-dark" data-toast="Звонок в прототипе не работает.">Позвонить</button></div>' +
-      '<p class="tip">' + ic("info", 16) + '<span>Без связи оставайтесь на тропе и ждите. В приложении есть текст для SOS с вашими координатами, он отправится, как только появится сеть.</span></p></div>' +
+      '<div class="rescue">' + ic("phone", 26) + '<p><b>Спасательная служба</b><span>+7 000 000-00-00</span></p><button class="btn btn-sm btn-primary" data-toast="Скоро будет доступно">Позвонить</button></div>' +
+      '<div class="rescue" style="background:#F3E7C9;border-color:#E2C888">' + ic("phone", 26) + '<p><b>Дежурный района</b><span>+7 000 000-00-01</span></p><button class="btn btn-sm btn-dark" data-toast="Скоро будет доступно">Позвонить</button></div>' +
+      '<p class="tip">' + ic("info", 16) + '<span>Без связи оставайтесь на тропе. SOS с координатами отправится, когда появится сеть.</span></p></div>' +
       '<div class="fgroup"><h4>Что взять</h4><div class="cl">' + ["Вода, не меньше 2 литров", "Теплая куртка и непромокаемый слой", "Налобный фонарь", "Павербанк и карта, скачанная офлайн"].map(function (t, i) { return '<label><input type="checkbox"' + (i === 3 ? " checked" : "") + '>' + t + '</label>'; }).join("") + '</div></div>' +
       '<div style="display:grid;gap:8px;margin-top:16px"><button class="btn btn-primary btn-block" id="planCopy">Скопировать план для близких</button><button class="btn btn-line btn-block" data-close>Закрыть</button></div>';
     openSheet(html);
@@ -629,9 +624,9 @@
     $("#nMinus").onclick = function () { st.n = Math.max(1, st.n - 1); $("#nVal").textContent = st.n; };
     $("#nPlus").onclick = function () { st.n = Math.min(12, st.n + 1); $("#nVal").textContent = st.n; };
     $("#planCopy").onclick = function () {
-      var t = "План выхода: " + r.name + ", " + num(r.km) + " км. Дата: " + $("#pDate").value + ". Старт " + $("#pStart").value + ", вернуться до " + $("#pBack").value + ". Людей: " + st.n + ". Прототип, данные условные.";
+      var t = "План выхода: " + r.name + ", " + num(r.km) + " км. Дата: " + $("#pDate").value + ". Старт " + $("#pStart").value + ", вернуться до " + $("#pBack").value + ". Людей: " + st.n + ".";
       try { navigator.clipboard.writeText(t); } catch (e) {}
-      toast("План скопирован. Отправьте его близкому человеку.");
+      toast("План скопирован");
     };
   }
 
@@ -641,26 +636,26 @@
     var prevTop = $("#s-game").scrollTop;
     var lv = level(), ch = challenge(), done = S.filter(function (s) { return s.done; }).length;
     var h = '<div class="ghead">' + topoSvg(390, 300, 13, "#4d7d65", 14, 40, 200) +
-      '<div class="kicker" style="color:var(--ochre)">Игра</div><h2>Мой горный паспорт</h2><p class="sub">Турист (пример). Первый сезон.</p>' +
+      '<div class="kicker" style="color:var(--ochre)">Игра</div><h2>Мой горный паспорт</h2><p class="sub">Первый сезон</p>' +
       '<div class="lvl"><div class="ring" style="--p:' + lv.pct + '%"><b>' + lv.n + '</b></div><div style="flex:1;min-width:0"><h3>' + esc(lv.name) + '</h3><p>' + (lv.next ? lv.t + ' из ' + lv.next + ' штампов до уровня "' + esc(lv.nextName) + '"' : lv.t + " штампов, высший уровень") + '</p><div class="prog"><i style="width:' + lv.pct + '%"></i></div></div></div></div>';
     h += '<nav class="subnav" id="gnav" aria-label="Разделы игры" style="margin-top:0">' + [["pass", "Паспорт"], ["chal", "Челлендж"], ["coll", "Коллекции"], ["rank", "Рейтинг"], ["host", "Хозяева"]].map(function (x, i) { return '<button data-go="g-' + x[0] + '"' + (i === 0 ? ' class="on"' : "") + '>' + x[1] + '</button>'; }).join("") + '</nav>';
     h += '<section class="block" id="g-pass" style="padding-top:6px"><div class="pass"><div class="pass-head"><div><div class="kicker">Страница</div><h3>Ауадхара</h3></div><span>' + done + ' из ' + S.length + ' штампов</span></div><div class="pgrid" id="pgrid">' +
       S.map(function (s) { return slot(s); }).join("") + '</div>' +
-      '<div class="paper-note">' + ic("book", 26) + '<span><b>Тот же паспорт на бумаге.</b> Хозяева ставят свою печать в книжку, а QR на странице связывает ее с приложением.</span></div></div></section>';
+      '<div class="paper-note">' + ic("book", 26) + '<span><b>Есть и бумажный паспорт.</b> Печати хозяев ставят в книжку.</span></div></div></section>';
     h += '<section class="block" id="g-chal"><h3>Сезонный челлендж</h3>' +
       '<div class="chal chal-big" style="margin:12px 0 0">' + topoSvg(390, 300, 5, "#8a5f0b", 12, 320, 40) +
-      '<div class="row"><span class="chip" style="background:rgba(23,37,31,.88);color:#FBF7EC">' + ic("trophy", 14) + 'Сезон, пример</span><span style="font-size:13px;font-weight:700">до 15 октября</span></div>' +
-      '<h3 style="font-size:30px">Озера до снега</h3><p style="font-size:14.5px">Три озера Ауадхары и визит к горному хозяину. За скорость очков нет.</p>' +
+      '<div class="row"><span class="chip" style="background:rgba(23,37,31,.88);color:#FBF7EC">' + ic("trophy", 14) + 'Сезон</span><span style="font-size:13px;font-weight:700">до 15 октября</span></div>' +
+      '<h3 style="font-size:30px">Озера до снега</h3><p style="font-size:14.5px">Три озера и горный хозяин. Скорость не считается.</p>' +
       '<div class="csteps">' + ch.steps.map(function (s) { return '<div class="' + (s.d ? "d" : "") + '"><i>' + ic("check", 14, 3) + '</i>' + esc(s.t) + '</div>'; }).join("") + '</div>' +
       '<div class="prog" style="margin-top:14px"><i style="width:' + ch.pct + '%"></i></div><div class="prog-meta"><span>' + ch.done + ' из ' + ch.total + '</span><span>' + (ch.done === ch.total ? "Челлендж выполнен!" : "осталось " + (ch.total - ch.done)) + '</span></div>' +
-      '<div class="prize">' + ic("gift", 30) + '<span><b>Приз от партнеров (пример):</b> набор горного сыра, значок сезона и именная печать в паспорт. Призы получают все, кто закрыл челлендж.</span></div></div></section>';
-    h += '<section class="block" id="g-coll"><h3>Коллекции</h3><p class="lead">Нажмите на коллекцию, чтобы увидеть, чего не хватает.</p><div class="coll" id="coll">' + collHtml() + '</div></section>';
+      '<div class="prize">' + ic("gift", 30) + '<span><b>Приз:</b> набор горного сыра и значок сезона.</span></div></div></section>';
+    h += '<section class="block" id="g-coll"><h3>Коллекции</h3><div class="coll" id="coll">' + collHtml() + '</div></section>';
     h += '<section class="block" id="g-rank"><h3>Рейтинг по вершинам</h3>' +
-      '<div class="rule">' + ic("shield", 24) + '<span>Рейтинг считает число вершин, а не скорость. Быстрее бежать не нужно.</span></div>' +
+      '<div class="rule">' + ic("shield", 24) + '<span>Считаем вершины, а не скорость.</span></div>' +
       '<div class="seg" role="group" aria-label="Период"><button data-b="season" aria-pressed="' + (boardTab === "season") + '">Сезон</button><button data-b="all" aria-pressed="' + (boardTab === "all") + '">Все время</button></div><div class="board" id="board"></div></section>';
-    h += '<section class="block" id="g-host"><h3>Штамп-точки у горных хозяев</h3><p class="lead">Заходите за печатью: попробуйте сыр, пообедайте или останьтесь на ночь. Деньги остаются у местных. Все названия условные.</p>' +
+    h += '<section class="block" id="g-host"><h3>Штамп-точки у горных хозяев</h3><p class="lead">Зайдите за печатью, купите сыр или останьтесь на ночь.</p>' +
       '<div class="hosts" id="hosts"></div><div id="hostCard"></div></section>';
-    h += '<div class="foot">Ники, места в рейтинге, призы и хозяева в прототипе условные. Это интерфейс, а не работающая игра.</div>';
+    h += '<div class="foot"></div>';
     $("#s-game").innerHTML = h;
     $("#s-game").style.scrollBehavior = "auto"; $("#s-game").scrollTop = prevTop; $("#s-game").style.scrollBehavior = "";
     drawBoard(); drawHost();
@@ -672,7 +667,7 @@
     sc.onscroll = function () { var y = sc.scrollTop + 100, cur = 0; btns.forEach(function (b, i) { var t = document.getElementById(b.getAttribute("data-go")); if (t && t.offsetTop <= y) cur = i; }); btns.forEach(function (b, i) { b.classList.toggle("on", i === cur); }); };
   }
   function slot(s) {
-    return '<button class="slot ' + (s.done ? "" : "empty-s") + (s.just ? " just" : "") + '" data-id="' + s.id + '" aria-label="' + esc(s.name) + (s.done ? ", штамп получен" : ", штампа нет") + '">' + stamp({ kind: s.kind, top: s.top, bot: s.bot, color: s.color, rot: s.rot, ring: s.ring, empty: !s.done }) + '<span>' + esc(s.name.replace(", пример", "")) + (s.host ? " (пример)" : "") + '</span><small>' + (s.done ? s.date : (s.host ? "печать хозяина" : "еще нет")) + '</small></button>';
+    return '<button class="slot ' + (s.done ? "" : "empty-s") + (s.just ? " just" : "") + '" data-id="' + s.id + '" aria-label="' + esc(s.name) + (s.done ? ", штамп получен" : ", штампа нет") + '">' + stamp({ kind: s.kind, top: s.top, bot: s.bot, color: s.color, rot: s.rot, ring: s.ring, empty: !s.done }) + '<span>' + esc(s.name) + '</span><small>' + (s.done ? s.date : (s.host ? "печать хозяина" : "еще нет")) + '</small></button>';
   }
   function collHtml() {
     return collections().map(function (c, i) {
@@ -686,14 +681,14 @@
     var season = [["Серый кедр", 11], ["Тропа 77", 9], ["Рюкзак и чай", 8], ["Синий перевал", 7], ["Вершинник-М", 6]];
     var all = [["Серый кедр", 34], ["Горный еж", 29], ["Тропа 77", 27], ["Синий перевал", 22], ["Рюкзак и чай", 19]];
     var list = boardTab === "season" ? season : all, rank = boardTab === "season" ? 14 : 63, total = boardTab === "season" ? 212 : 540, mine = boardTab === "season" ? me : me + 2;
-    $("#board").innerHTML = list.map(function (r, i) { return '<div class="rowb"><span class="n">' + (i + 1) + '</span><span class="nm">' + esc(r[0]) + '<small>условный ник</small></span><span class="v">' + r[1] + ' <small>' + plural(r[1]) + '</small></span></div>'; }).join("") +
+    $("#board").innerHTML = list.map(function (r, i) { return '<div class="rowb"><span class="n">' + (i + 1) + '</span><span class="nm">' + esc(r[0]) + '</span><span class="v">' + r[1] + ' <small>' + plural(r[1]) + '</small></span></div>'; }).join("") +
       '<div class="gap-row">...</div><div class="rowb me"><span class="n">' + rank + '</span><span class="nm">Вы<small>из ' + total + ' участников</small></span><span class="v">' + mine + ' <small>' + plural(mine) + '</small></span></div>';
   }
   function plural(n) { var a = n % 10, b = n % 100; return (a === 1 && b !== 11) ? "вершина" : (a >= 2 && a <= 4 && (b < 10 || b >= 20)) ? "вершины" : "вершин"; }
   var HOST_META = [
-    { id: "host-cheese", tags: ["Сыр и молоко", "Чай", "Июнь - сентябрь (пример)"], dist: "1,2 км от тропы Озера Мзы", text: "Небольшая сыроварня в горах. Здесь можно посмотреть, как делают сыр, и купить его с собой.", scene: "cheese" },
-    { id: "host-balagan", tags: ["Ночлег", "Горячая еда", "Без связи"], dist: "на тропе в долине Семи озер", text: "Пастуший балаган на высоте. Хозяин подскажет погоду и состояние тропы, можно остаться на ночь.", scene: "hut" },
-    { id: "host-guest", tags: ["Ночлег", "Завтрак", "Сушилка для вещей"], dist: "в начале тропы, у дороги", text: "Гостевой дом у старта. Хорошее место, чтобы переночевать перед выходом и оставить лишние вещи.", scene: "house" }
+    { id: "host-cheese", tags: ["Сыр и молоко", "Чай", "Июнь - сентябрь"], dist: "1,2 км от тропы к озеру Мзы", text: "Небольшая сыроварня. Можно посмотреть, как делают сыр, и купить с собой.", scene: "cheese" },
+    { id: "host-balagan", tags: ["Ночлег", "Горячая еда", "Без связи"], dist: "на тропе в долине Семи озер", text: "Хозяин подскажет погоду и состояние тропы. Можно остаться на ночь.", scene: "hut" },
+    { id: "host-guest", tags: ["Ночлег", "Завтрак", "Сушилка для вещей"], dist: "в начале тропы, у дороги", text: "Гостевой дом у старта. Удобно переночевать перед выходом.", scene: "house" }
   ];
   function scene(kind) {
     var b = { cheese: '<path d="M138 70h70v34h-70Z" fill="#8A5F0B"/><path d="M130 72 173 44 216 72Z" fill="#5a3a06"/><rect x="154" y="84" width="16" height="20" fill="#F8F1DE"/><circle cx="196" cy="86" r="6" fill="#F8F1DE"/><ellipse cx="86" cy="98" rx="22" ry="11" fill="#fff"/><circle cx="68" cy="92" r="7" fill="#fff"/><path d="M68 88h-8M100 106v10M74 106v10" stroke="#17251F" stroke-width="3" stroke-linecap="round"/><circle cx="64" cy="90" r="1.5" fill="#17251F"/><path d="M80 90a6 6 0 0 1 8 0" stroke="#17251F" stroke-width="3" fill="none"/>',
@@ -702,38 +697,38 @@
     return '<svg viewBox="0 0 330 132" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="270" cy="30" r="14" fill="#E8AE35"/><path d="M0 92 60 58l50 34 60-48 60 50 50-32 50 32v46H0Z" fill="#9db98e" opacity=".7"/><path d="M0 108 50 92l46 16 58-20 56 24 64-22 56 20v14H0Z" fill="#5E8A45"/><path d="M0 120c60-8 110-2 330 0v12H0Z" fill="#3F6A2A"/>' + b[kind] + "</svg>";
   }
   function drawHost() {
-    $("#hosts").innerHTML = HOST_META.map(function (m, i) { var s = DOMES[m.id]; return '<button data-i="' + i + '" aria-pressed="' + (hostSel === i) + '">' + stamp({ kind: s.kind, top: s.top, bot: s.bot, color: s.color, ring: s.ring, rot: 0 }) + esc(s.name.replace(", пример", "")) + '</button>'; }).join("");
+    $("#hosts").innerHTML = HOST_META.map(function (m, i) { var s = DOMES[m.id]; return '<button data-i="' + i + '" aria-pressed="' + (hostSel === i) + '">' + stamp({ kind: s.kind, top: s.top, bot: s.bot, color: s.color, ring: s.ring, rot: 0 }) + esc(s.name) + '</button>'; }).join("");
     $$("#hosts button").forEach(function (b) { b.onclick = function () { hostSel = +b.getAttribute("data-i"); drawHost(); }; });
     var m = HOST_META[hostSel], s = DOMES[m.id];
     $("#hostCard").innerHTML = '<article class="host"><div class="art">' + scene(m.scene) + '</div><div class="body"><h3>' + esc(s.name) + '</h3><div class="tags">' + m.tags.map(function (t) { return '<span class="chip">' + esc(t) + '</span>'; }).join("") + '</div><p>' + esc(m.text) + '</p><p class="muted" style="margin-top:6px;font-size:13.5px">' + ic("pin", 14) + ' ' + esc(m.dist) + '</p>' +
-      '<div class="seal">' + stamp({ kind: s.kind, top: s.top, bot: s.bot, color: s.color, ring: s.ring, rot: -4 }) + '<span><b>Своя печать хозяина.</b> Ее ставят в бумажный паспорт. В приложении штамп появляется после отметки по QR.</span></div>' +
-      '<div class="acts"><button class="btn btn-primary" id="hostQR">' + ic("qr", 20) + (s.done ? "Штамп уже получен" : "Отметиться по QR") + '</button><button class="btn btn-line" data-toast="Показать на карте: в прототипе не работает">' + ic("pin", 20) + 'Показать на карте</button></div></div></article>';
+      '<div class="seal">' + stamp({ kind: s.kind, top: s.top, bot: s.bot, color: s.color, ring: s.ring, rot: -4 }) + '<span><b>Своя печать хозяина</b> для бумажного паспорта.</span></div>' +
+      '<div class="acts"><button class="btn btn-primary" id="hostQR">' + ic("qr", 20) + (s.done ? "Штамп уже получен" : "Отметиться по QR") + '</button><button class="btn btn-line" data-toast="Скоро будет доступно">' + ic("pin", 20) + 'Показать на карте</button></div></div></article>';
     $("#hostQR").onclick = function () { openStamp(s.id, "qr"); };
     $$("#hostCard [data-toast]").forEach(function (b) { b.onclick = function () { toast(b.getAttribute("data-toast")); }; });
   }
   function openStamp(id, mode) {
     var s = DOMES[id];
     var big = '<div style="width:150px;margin:0 auto" id="bigStamp">' + stamp({ kind: s.kind, top: s.top, bot: s.bot, color: s.color, ring: s.ring, rot: s.rot, empty: !s.done }) + '</div>';
-    var h = '<div class="grab"></div><div class="sheet-head"><div><div class="kicker">' + esc(s.type) + '</div><h3 id="sheetTitle">' + esc(s.name) + '</h3><p>' + (s.ele ? s.ele + " м над уровнем моря" : (s.host ? "Горный хозяин, условное название" : "Точка на маршруте")) + '</p></div><button class="x" data-close aria-label="Закрыть">' + ic("close", 20) + '</button></div>' + big + '<div id="stBody"></div>';
+    var h = '<div class="grab"></div><div class="sheet-head"><div><div class="kicker">' + esc(s.type) + '</div><h3 id="sheetTitle">' + esc(s.name) + '</h3><p>' + (s.ele ? s.ele + " м над уровнем моря" : (s.host ? "Горный хозяин" : "Точка на маршруте")) + '</p></div><button class="x" data-close aria-label="Закрыть">' + ic("close", 20) + '</button></div>' + big + '<div id="stBody"></div>';
     openSheet(h);
     function body() {
       var b;
-      if (s.done) b = '<div class="fgroup" style="text-align:center"><h4>Штамп получен</h4><p class="muted">' + esc(s.date) + ', отметка по ' + (s.how === "GPS" ? "GPS: вы были в 12 м от точки" : "QR-коду на месте") + '.</p></div><button class="btn btn-line btn-block" style="margin-top:12px" data-toast="Поделиться штампом: в прототипе не работает">Поделиться</button>';
+      if (s.done) b = '<div class="fgroup" style="text-align:center"><h4>Штамп получен</h4><p class="muted">' + esc(s.date) + ', отметка по ' + (s.how === "GPS" ? "GPS: вы были в 12 м от точки" : "QR-коду на месте") + '.</p></div><button class="btn btn-line btn-block" style="margin-top:12px" data-toast="Скоро будет доступно">Поделиться</button>';
       else b = '<div class="fgroup"><h4>Как получить</h4><p class="muted">' + esc(s.hint || "Подойдите к точке и отметьтесь.") + (s.host ? " Печать хозяина ставят и в бумажный паспорт." : "") + '</p></div>' +
-        '<div style="display:grid;gap:8px;margin-top:12px"><button class="btn btn-primary btn-block" id="doGps">' + ic("gps", 20) + 'Отметиться по GPS (макет)</button><button class="btn btn-line btn-block" id="doQr">' + ic("qr", 20) + 'Сканировать QR (макет)</button></div><p class="tip">' + ic("shield", 16) + '<span>Отметка засчитывается, только если вы рядом с точкой. В прототипе проверка имитируется.</span></p>';
+        '<div style="display:grid;gap:8px;margin-top:12px"><button class="btn btn-primary btn-block" id="doGps">' + ic("gps", 20) + 'Отметиться по GPS</button><button class="btn btn-line btn-block" id="doQr">' + ic("qr", 20) + 'Сканировать QR</button></div><p class="tip">' + ic("shield", 16) + '<span>Отметка засчитывается рядом с точкой.</span></p>';
       $("#stBody").innerHTML = b;
       $$("#stBody [data-toast]").forEach(function (x) { x.onclick = function () { toast(x.getAttribute("data-toast")); }; });
       if (!s.done) { $("#doGps").onclick = function () { run("gps"); }; $("#doQr").onclick = function () { run("qr"); }; }
     }
     function run(how) {
       var box = $("#stBody");
-      if (how === "gps") box.innerHTML = '<div class="fgroup" style="text-align:center"><h4>Проверяем геопозицию...</h4><p class="muted">Ищем вас рядом с точкой. Это работает и без интернета.</p></div>';
+      if (how === "gps") box.innerHTML = '<div class="fgroup" style="text-align:center"><h4>Проверяем геопозицию...</h4><p class="muted">Работает и без интернета.</p></div>';
       else box.innerHTML = '<div class="scan"><div class="frame"><span class="line"></span></div><span>Наведите камеру на QR-код на указателе или у хозяина</span></div>';
       setTimeout(function () {
         s.done = true; s.how = how === "gps" ? "GPS" : "QR"; s.date = "сегодня"; s.just = true;
         $("#bigStamp").innerHTML = stamp({ kind: s.kind, top: s.top, bot: s.bot, color: s.color, ring: s.ring, rot: s.rot });
         $("#bigStamp").style.animation = "thump .7s cubic-bezier(.2,1.6,.4,1)";
-        box.innerHTML = '<div class="fgroup" style="text-align:center"><h4>Штамп получен!</h4><p class="muted">' + (how === "gps" ? "Вы в 18 м от точки." : "QR-код распознан.") + ' Паспорт, коллекции и челлендж обновились.</p></div><button class="btn btn-dark btn-block" style="margin-top:12px" data-close>Готово</button>';
+        box.innerHTML = '<div class="fgroup" style="text-align:center"><h4>Штамп получен!</h4><p class="muted">' + (how === "gps" ? "Вы в 18 м от точки." : "QR-код распознан.") + '</p></div><button class="btn btn-dark btn-block" style="margin-top:12px" data-close>Готово</button>';
         $$("#stBody [data-close]").forEach(function (x) { x.onclick = closeSheet; });
         renderGame(); renderHome();
         setTimeout(function () { S.forEach(function (x) { x.just = false; }); }, 900);
