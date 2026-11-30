@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Горный паспорт Абхазии - прототип интерфейса</title>
+<meta name="description" content="Кликабельный прототип интерфейса: проверенные горные маршруты Ауадхары, панорамы 360, офлайн и игра со штампами. Данные условные.">
+<meta name="theme-color" content="#1F3D31">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="vendor/pannellum/pannellum.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+<div class="stage">
+
+  <aside class="side side-left" aria-label="О прототипе">
+    <div class="side-mark">
+      <svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true"><use href="#logo"/></svg>
+    </div>
+    <h1 class="side-title">Горный паспорт Абхазии</h1>
+    <p class="side-lead">Кликабельный прототип интерфейса. Нажимайте на экран телефона: он работает как настоящий, только без бэкенда.</p>
+    <div class="side-tag"><span class="dot"></span>Прототип интерфейса. Данные условные</div>
+    <ol class="side-steps">
+      <li><a href="#/home"><b>1</b><span>Главная<small>что это, вход в маршруты и игру, сезонный челлендж</small></span></a></li>
+      <li><a href="#/routes"><b>2</b><span>Маршруты<small>4 маршрута Ауадхары и подробная карточка</small></span></a></li>
+      <li><a href="#/routes/seven-lakes"><b>3</b><span>Карточка "Семь озер"<small>карта, профиль, прогулка по тропе 360, развилка, план выхода</small></span></a></li>
+      <li><a href="#/game"><b>4</b><span>Игра<small>паспорт со штампами, коллекции, рейтинг, челлендж</small></span></a></li>
+    </ol>
+  </aside>
+
+  <main class="phone" id="phone">
+    <div class="phone-notch" aria-hidden="true"></div>
+    <div class="app" id="app">
+      <div class="banner" role="note">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3 2 21h20L12 3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10v5M12 18v.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span>Прототип интерфейса. Данные условные</span>
+      </div>
+
+      <div class="screens" id="screens">
+        <section class="screen" id="s-home" data-tab="home" aria-label="Главная"></section>
+        <section class="screen" id="s-routes" data-tab="routes" aria-label="Маршруты"></section>
+        <section class="screen" id="s-route" data-tab="routes" aria-label="Карточка маршрута"></section>
+        <section class="screen" id="s-game" data-tab="game" aria-label="Игра"></section>
+      </div>
+
+      <nav class="tabbar" id="tabbar" aria-label="Разделы">
+        <a href="#/home" data-tab="home">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 19 9.5 8l3.5 6 2.2-3.5L21 19H3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <span>Главная</span>
+        </a>
+        <a href="#/routes" data-tab="routes">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M5 20c0-6 6-4 6-9a3 3 0 1 1 6 0c0 3-3 4-3 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="1 0"/><circle cx="5" cy="20" r="1.6" fill="currentColor"/><path d="M17.5 5.5v.01" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+          <span>Маршруты</span>
+        </a>
+        <a href="#/game" data-tab="game">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="11" r="3.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 17h7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span>Игра</span>
+        </a>
+      </nav>
+
+      <div class="sheet-layer" id="sheetLayer" hidden>
+        <div class="sheet-backdrop" data-close></div>
+        <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle"></div>
+      </div>
+      <div class="lightbox" id="lightbox" hidden></div>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </div>
+  </main>
+
+  <aside class="side side-right" aria-label="Подсказки">
+    <h2>Что можно потрогать</h2>
+    <ul class="side-list">
+      <li>Карта: двигайте, увеличивайте, включайте слои воды и ночевок.</li>
+      <li>Профиль высоты: ведите пальцем или мышью, точка бежит по карте.</li>
+      <li>Прогулка по тропе: стрелки вперед и назад, точка бежит по карте.</li>
+      <li>"План выхода": форма и контакты спасателей.</li>
+      <li>Паспорт: нажмите на пустой штамп и "отметьтесь".</li>
+    </ul>
+    <p class="side-note">Трек, цифры, даты и названия хозяев в прототипе условные. Реальных партнеров здесь нет.</p>
+  </aside>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="logo" viewBox="0 0 64 64">
+      <circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="2.4"/>
+      <circle cx="32" cy="32" r="25.5" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 3"/>
+      <path d="M13 43 25 22l7 11 4-6 15 16H13Z" fill="currentColor"/>
+      <path d="M22.5 27.5 25 22l2.6 4.2-1.6 1.2-1.6-1.4-1.9 1.5Z" fill="#F3ECDB"/>
+      <path d="M17 48c6-3 9 2 15-1s10 1 15-1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="1 4"/>
+    </symbol>
+  </defs>
+</svg>
+
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="vendor/pannellum/pannellum.js"></script>
+<script src="js/routes-data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
